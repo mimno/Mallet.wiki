@@ -1,5 +1,3 @@
-Importing data
-
 MALLET represents data as lists of "instances". All MALLET instances include a data object. An instance can also include a name and (in classification contexts) a label. For example, if the application is guessing the language of web pages, an instance might consist of a vector of word counts (data), the URL of the page (name) and the language of the page (label).
 
 For information about the MALLET data import API, see the [data import developer's guide](import_devel).
