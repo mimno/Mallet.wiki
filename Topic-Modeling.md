@@ -8,6 +8,7 @@ The MALLET topic model package includes an extremely fast and highly scalable im
 __Importing Documents__: Once MALLET has been downloaded and installed, the next step is to import text files into MALLET's internal format. The following instructions assume that the documents to be used as input to the topic model are in separate files, in a directory that contains no other files. See the introduction to importing data in MALLET for more information and other import methods.
 
 Change to the MALLET directory and run the command
+
    bin/mallet import-dir --input /data/topic-input --output topic-input.mallet \
      --keep-sequence --remove-stopwords
 
