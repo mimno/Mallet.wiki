@@ -9,7 +9,7 @@ __Importing Documents__: Once MALLET has been downloaded and installed, the next
 
 Change to the MALLET directory and run the command
 
-   bin/mallet import-dir --input /data/topic-input --output topic-input.mallet \
+    bin/mallet import-dir --input /data/topic-input --output topic-input.mallet \
      --keep-sequence --remove-stopwords
 
 To learn more about options for the import-dir command use the argument "--help".
