@@ -1,9 +1,9 @@
 [Importing Data](Importing_Data)
 
-[Classification]
+[Classification](Classification)
 
-[Sequence Tagging]
+[Sequence Tagging](Sequence Tagging)
 
-[Topic Modeling]
+[Topic Modeling](Topic Modeling)
 
-[Optimization]
+[Optimization](Optimization)
