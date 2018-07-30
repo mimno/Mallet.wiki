@@ -6,4 +6,6 @@
 
 [Topic Modeling](Topic-Modeling)
 
+[Word Embeddings(Word-Embeddings)
+
 [Optimization](Optimization)
