@@ -42,3 +42,32 @@ can be imported with
     bin/mallet import-svmlight --input train test --output train.mallet test.mallet
 
 Note that the input and output arguments can take multiple files that are processed together using the same Pipe. Note that the target and feature fields can be either indices or strings. If they are indices, note that the indices in the Mallet alphabets and indices in the file may be different, though the data is equivalent. Real valued targets are not supported.
+
+_SVMLight format for sequence input:_ In some cases we want to convert feature:count pairs to sequences of tokens, for example as topic model input. This tool assumes that strings have already been converted to integer ids. There are two input files. The first is a vocabulary in order:
+
+    cat
+    dog
+    rabbit
+
+The second is the actual documents, one per line. There are by default positions for instance name and label, these can be turned off by changing the `--line-regex` format and the command line options specifying which capturing groups in the line regex correspond to which fields. Each `data` segment must start with the number of distinct words in the document:
+
+    1	Y	2 1:5 2:4
+    2	N	3 0:3 1:6 2:1
+    3	Y	2 0:4 2:2
+
+The first instance has name `1`, label `Y`, two distinct words, five tokens of word ID 1 (`dog`), four tokens of word ID 2 (`rabbit`). To run:
+
+    bin/mallet run cc.mallet.classify.tui.MultFileToSequences --input test.docs --vocabulary test.vocab --output test.seq 
+
+To confirm correct formatting (note word order is randomized):
+
+    bin/mallet info --print-instances --input test.seq
+    1	Y	0: rabbit (2)
+    1: dog (1)
+    2: dog (1)
+    3: rabbit (2)
+    4: rabbit (2)
+    5: dog (1)
+    6: dog (1)
+    7: dog (1)
+    8: rabbit (2)
