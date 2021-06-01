@@ -25,7 +25,8 @@ Use the option `--help` to get a complete list of options for the train-topics c
 `--num-topics [NUMBER]` The number of topics to use. The best number depends on what you are looking for in the model. The default (10) will provide a broad overview of the contents of the corpus. The number of topics should depend to some degree on the size of the collection, but 200 to 400 will produce reasonably fine-grained results.
 
 `--num-iterations [NUMBER]` The number of sampling iterations should be a trade off between the time taken to complete sampling and the quality of the topic model.
-Hyperparameter Optimization
+
+### Hyperparameter Optimization
 
 `--optimize-interval [NUMBER]` This option turns on hyperparameter optimization, which allows the model to better fit the data by allowing some topics to be more prominent than others. Optimization every 10 iterations is reasonable.
 
